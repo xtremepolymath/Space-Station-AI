@@ -1,0 +1,54 @@
+body {
+    font-family: monospace;
+    height: 95vh;
+    width: 95vw;
+    background: black;
+    color: black;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+
+.hal {
+    height: 75vh;
+    margin-bottom: 2rem;
+}
+
+#listen-but {
+    cursor: pointer;
+    width: 300px;
+    border: solid 4px rgb(165, 165, 165);
+    border-radius: 20px;
+    padding: 1rem;
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.but-default {
+    background: rgb(111, 197, 255);
+}
+
+.but-listen {
+    background: rgb(104, 214, 104);
+}
+
+.but-respond {
+    background: rgb(241, 89, 89);
+}
+
+.red-circle {
+    position: absolute;
+    background: radial-gradient(circle at 50% 50%, rgba(255, 0, 0, 1) 10%, rgba(238, 130, 130, 0) 100%);
+    height: 500px;
+    width: 500px;
+    border-radius: 50%;
+    transform: translateY(-50px);
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
